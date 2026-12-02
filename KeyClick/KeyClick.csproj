@@ -1,0 +1,26 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <UseWindowsForms>true</UseWindowsForms>
+    <RootNamespace>KeyClick</RootNamespace>
+    <AssemblyName>KeyClick</AssemblyName>
+    <LangVersion>5.0</LangVersion>
+    <AssemblyTitle>Key Click</AssemblyTitle>
+    <Product>Key Click</Product>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Compile Include="Program.cs" />
+    <Compile Include="KeyboardHook.cs" />
+    <Compile Include="TrayContext.cs" />
+    <Compile Include="KeySound.cs" />
+    <Compile Include="Settings.cs" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <EmbeddedResource Include="Resources\typewriter.wav" />
+  </ItemGroup>
+
+</Project>
